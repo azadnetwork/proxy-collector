@@ -60,65 +60,16 @@ Location Proxy²
 👇
  https://t.me/proxy?server=arp.arps.bbroot.com&port=8080&s…
 ==============================
-https://t.me/proxy?server=arp.arps.bbroot.com&port=443&secret=eeb98595717c4e16fb141a29a63b2fbea2706574726f766963682e7275
-https://t.me/proxy?server=arp.arps.bbroot.com&port=8080&secret=ee45cddcfe9de19dada286a018c56040c3706574726f766963682e7275
+tg://proxy?server=mo.lock1.app&port=8080&secret=eebe6d4f6c02e438a11fa22bf503491e90706574726f766963682e7275
+tg://proxy?server=po.lock1.app&port=443&secret=ee1c770940ea7b3d67be7ecd6e24b8ca54706574726f766963682e7275
 
 --- Caption ---
-📶
-Proxy. Super. Fast
-:..
-⚡️
-💎
-4️⃣
-🔤
-🔤
-🔤
-🔤
-🔤
-🇩🇪
-Location Proxy²
-👇
-👇
-👇
-https://t.me/proxy?server=arp.arps.bbroot.com&port=443&secret=eeb98595717c4e16fb141a29a63b2fbea2706574726f766963682e7275
-🇦🇹
-Location Proxy²
-👇
-👇
-👇
-https://t.me/proxy?server=arp.arps.bbroot.com&port=8080&secret=ee45cddcfe9de19dada286a018c56040c3706574726f766963682e7275
-🚀
-🌟
-@Proxyking007
-🌟
-🚀
+tg://proxy?server=mo.lock1.app&port=8080&secret=eebe6d4f6c02e438a11fa22bf503491e90706574726f766963682e7275
+tg://proxy?server=po.lock1.app&port=443&secret=ee1c770940ea7b3d67be7ecd6e24b8ca54706574726f766963682e7275
 ==============================
-https://t.me/proxy?server=arp.arps.bbroot.com&port=443&secret=eeb98595717c4e16fb141a29a63b2fbea2706574726f766963682e7275
-https://t.me/proxy?server=arp.arps.bbroot.com&port=8080&s…
+tg://proxy?server=mo.lock1.app&port=8080&secret=eebe6d4f6c02e438a11fa22bf503491e90706574726f766963682e7275
+tg://proxy?server=po.lock1.app&port=443&secret=ee1c770940ea7b3d67be7ecd6e24b8ca54706574726f766963682e7275
 
 --- Caption ---
-📶
-Proxy. Super. Fast:..
-⚡️
-💎
- 
-4️⃣
-🔤
-🔤
-🔤
-🔤
-🔤
- 
-🇩🇪
-Location Proxy²
-👇
-👇
-👇
- https://t.me/proxy?server=arp.arps.bbroot.com&port=443&secret=eeb98595717c4e16fb141a29a63b2fbea2706574726f766963682e7275 
-🇦🇹
-Location Proxy²
-👇
-👇
-👇
- https://t.me/proxy?server=arp.arps.bbroot.com&port=8080&s…
+tg://proxy?server=mo.lock1.app&port=8080&secret=eebe6d4f6c02e438a11fa22bf503491e90706574726f766963682e7275 tg://proxy?server=po.lock1.app&port=443&secret=ee1c770940ea7b3d67be7ecd6e24b8ca54706574726f766963682e7275
 ==============================
