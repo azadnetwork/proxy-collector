@@ -88,3 +88,48 @@ tg://proxy?server=85.133.194.34&port=2020&secret=dd1603010200010001fc030386e24c3
 🛜
    tg://proxy?server=85.133.224.10&port=8443&secret=104462821249bd7ac519130220c25d09   tg://proxy?server=85.133.194.34&port=2020&secret=dd1603010200010001fc030386e24c3add   tg://proxy?server=5.222.165.27&port=84…
 ==============================
+tg://proxy?server=85.133.224.10&port=8443&secret=104462821249bd7ac519130220c25d09
+tg://proxy?server=85.133.194.34&port=2020&secret=dd1603010200010001fc030386e24c3add
+tg://proxy?server=5.222.165.27&port=8443&secret=dd104462821249bd7ac519130220c25d09
+tg://proxy?server=91.234.147.13&port=2020&secret=00000000000000000000000000000000
+
+--- Caption ---
+🌎
+ پروکسی پرسرعت متصل 
+🔴
+✔️
+ تست شده با : 
+🛜
+🛜
+🛜
+🛜
+tg://proxy?server=85.133.224.10&port=8443&secret=104462821249bd7ac519130220c25d09
+tg://proxy?server=85.133.194.34&port=2020&secret=dd1603010200010001fc030386e24c3add
+tg://proxy?server=5.222.165.27&port=8443&secret=dd104462821249bd7ac519130220c25d09
+tg://proxy?server=91.234.147.13&port=2020&secret=00000000000000000000000000000000
+✅
+ متصل شدی ری اکشن بزن 
+🧡
+🟢
+پخش کنید بقیه هم متصل بشن 
+🆓
+🌐
+ 
+@IRAN_V2PING
+==============================
+tg://proxy?server=85.133.224.10&port=8443&secret=104462821249bd7ac519130220c25d09
+tg://proxy?server=85.133.194.34&port=2020&secret=dd1603010200010001fc030386e24c3add
+
+--- Caption ---
+🌎
+ پروکسی پرسرعت متصل 
+🔴
+ 
+✔️
+ تست شده با : 
+🛜
+🛜
+🛜
+🛜
+   tg://proxy?server=85.133.224.10&port=8443&secret=104462821249bd7ac519130220c25d09   tg://proxy?server=85.133.194.34&port=2020&secret=dd1603010200010001fc030386e24c3add   tg://proxy?server=5.222.165.27&port=84…
+==============================
